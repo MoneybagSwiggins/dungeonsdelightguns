@@ -2,7 +2,6 @@ package net.snasner.ddguns;
 
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -11,7 +10,6 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -20,6 +18,8 @@ import net.snasner.ddguns.item.ModCreativeModTabs;
 import net.snasner.ddguns.item.ModItems;
 import org.slf4j.Logger;
 import top.ribs.scguns.client.screen.BlueprintScreen;
+import top.ribs.scguns.common.ProjectileManager;
+import top.ribs.scguns.common.entity.projectile.BodkinProjectileEntity;
 
 import java.util.List;
 
@@ -57,6 +57,8 @@ public class dungeonsdelightguns
 
     private void commonSetup(final FMLCommonSetupEvent event)
     {
+        ProjectileManager.getInstance().registerFactory(ModItems.BODKIN.get(), (worldIn, entity, weapon, item, modifiedGun) ->
+            new BodkinProjectileEntity(ModEntities.BODKIN_PROJECTILE.get(), worldIn, entity, weapon, item, modifiedGun));
     }
 
     // Add the example block item to the building blocks tab
