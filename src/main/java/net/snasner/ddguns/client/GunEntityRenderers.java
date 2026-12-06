@@ -4,6 +4,7 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import net.snasner.ddguns.init.ModEntities;
 import top.ribs.scguns.client.render.entity.ProjectileRenderer;
 
 import static net.snasner.ddguns.dungeonsdelightguns.MODID ;

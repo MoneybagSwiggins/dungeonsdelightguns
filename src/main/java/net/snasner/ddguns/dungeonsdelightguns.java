@@ -14,12 +14,13 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.snasner.ddguns.client.render.ClientHandler;
+import net.snasner.ddguns.common.entity.projectile.BodkinProjectileEntity;
+import net.snasner.ddguns.init.ModEntities;
 import net.snasner.ddguns.item.ModCreativeModTabs;
 import net.snasner.ddguns.item.ModItems;
 import org.slf4j.Logger;
 import top.ribs.scguns.client.screen.BlueprintScreen;
 import top.ribs.scguns.common.ProjectileManager;
-import top.ribs.scguns.common.entity.projectile.BodkinProjectileEntity;
 
 import java.util.List;
 
