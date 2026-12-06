@@ -1,0 +1,31 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation": {
+			"loop": true,
+			"bones": {
+				"gun_body": {
+					"rotation": {
+						"vector": [1.0848, -4.8811, -60.0462]
+					}
+				},
+				"left_arm": {
+					"rotation": {
+						"vector": [-100.2377, 12.3071, -2.2046]
+					},
+					"position": {
+						"vector": [-4.57781, 7.11905, 1.59977]
+					}
+				},
+				"right_arm": {
+					"rotation": {
+						"vector": [-107.7314, -24.739, 12.4075]
+					},
+					"position": {
+						"vector": [5.33719, 23.04493, -0.59635]
+					}
+				}
+			}
+		}
+	}
+}

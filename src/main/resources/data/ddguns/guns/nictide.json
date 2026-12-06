@@ -1,0 +1,62 @@
+{
+  "display": {
+    "flash": {
+      "size": 1.0,
+      "yOffset": 3.9,
+      "zOffset": -5.0,
+      "textureLocation": "muzzle_flash_11"
+    }
+  },
+  "general": {
+    "alwaysSpread": false,
+    "fireMode": "scguns:semi_automatic",
+    "gripType": "scguns:two_handed",
+    "baseGripType": "scguns:minigun_2",
+    "rate": 13,
+    "recoilAngle": 5.0,
+    "recoilKick": 2.0,
+    "spread": 3.0,
+    "meleeDamage": 2.0,
+    "meleeCooldownTicks": 10,
+    "meleeReach": 2.5,
+    "hotBarrelRate": 24,
+    "criticalChance": 0.15,
+    "isRevolver": true
+  },
+  "modules": {
+    "attachments": {
+      "barrel": {
+        "yOffset": 3.9,
+        "zOffset": -6.4
+      },
+      "stock": {
+        "scale": 0.0
+      }
+    }
+  },
+  "projectile": {
+    "advantage": "scguns:none",
+    "damage": 7.5,
+    "ejectsCasing": false,
+    "gravity": false,
+    "item": "scguns:osborne_slug",
+    "life": 200,
+    "size": 1.0,
+    "speed": 0.2,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 45,
+    "maxAmmo": 6,
+    "reloadItem": "minecraft:cake",
+    "reloadTimer": 18,
+    "reloadType": "scguns:manual"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "scguns:item.sculk.fire",
+    "fire": "scguns:item.sculk.fire",
+    "reload": "scguns:item.gauss.reload",
+    "silencedFire": "scguns:item.makeshift_rifle.silenced_fire"
+  }
+}
