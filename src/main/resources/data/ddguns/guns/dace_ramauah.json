@@ -1,0 +1,80 @@
+{
+  "display": {
+    "flash": {
+      "size": 1.0,
+      "yOffset": 3.5,
+      "zOffset": -8.5,
+      "textureLocation": "muzzle_flash_1",
+      "spawnParticles": true,
+      "particleType": "dungeonsdelight:monster_smoke",
+      "particleCount": 6,
+      "particleSpread": 0.7,
+      "particleRingRadius": 0.7
+    }
+  },
+  "general": {
+    "fireMode": "scguns:burst",
+    "burstAmount": 8,
+    "burstCooldown": 30,
+    "gripType": "scguns:one_handed",
+    "baseGripType": "scguns:one_handed",
+    "rate": 7,
+    "meleeDamage": 2.5,
+    "meleeCooldownTicks": 20,
+    "hotBarrelRate": 4,
+    "criticalChance": 0.05
+  },
+  "modules": {
+    "attachments": {
+      "barrel": {
+        "yOffset": 3.5,
+        "zOffset": -10.5
+      },
+      "stock": {
+        "scale": 0.0
+      },
+      "magazine": {
+        "scale": 0.0
+      }
+    },
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 5.9,
+      "zOffset": 1.25
+    }
+  },
+  "projectile": {
+    "advantage": "scguns:none",
+    "damageFalloffStart": 15.0,
+    "damageFalloffEnd": 40.0,
+    "damageFalloffMinMultiplier": 0.65,
+    "damage": 15.0,
+    "projectileAmount": 3,
+    "alwaysSpread": true,
+    "recoilAngle": 12.5,
+    "recoilKick": 0.0,
+    "spread": 4.0,
+    "ejectsCasing": false,
+    "gravity": false,
+    "item": "scguns:buckshot",
+    "life": 55,
+    "size": 0.05,
+    "speed": 4.5,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 10,
+    "maxAmmo": 8,
+    "reloadTimer": 200,
+    "reloadItem": "scguns:buckshot",
+    "reloadType": "scguns:single_item"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "scguns:item.blackpowder.fire",
+    "fire": "scguns:item.blackpowder.fire",
+    "reload": "scguns:item.gauss.reload",
+    "silencedFire": "scguns:item.bruiser.silenced_fire",
+    "flyby": "scguns:bullet.flyby1"
+  }
+}

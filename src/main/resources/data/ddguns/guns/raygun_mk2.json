@@ -8,6 +8,7 @@
     }
   },
   "general": {
+    "weaponType": "plasma",
     "fireMode": "scguns:burst",
     "burstAmount": 3,
     "burstCooldown": 20,

@@ -21,6 +21,7 @@ public enum SpecialModels {
     NEBILITSA_MAIN("nebilitsa/main"),
     MILLEND_OVERDRIVE_MAIN("millend_overdrive/main"),
     RAYGUN_MK2_MAIN("raygun_mk2/main"),
+    ANISE_MAIN("anise/main"),
     FLINT_LOCKEWOOD_MAIN("flint_lockewood/main"),
     FLINT_LOCKEWOOD_STOCK_LIGHT("flint_lockewood/light_stock"),
     FLINT_LOCKEWOOD_STOCK_HEAVY("flint_lockewood/heavy_stock"),

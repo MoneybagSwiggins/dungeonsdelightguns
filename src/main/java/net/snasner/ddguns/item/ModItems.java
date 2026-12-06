@@ -6,6 +6,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.snasner.ddguns.dungeonsdelightguns;
+import top.ribs.scguns.common.item.ddguns.PreloadedGunItem;
 import top.ribs.scguns.init.ModSounds;
 import top.ribs.scguns.item.BlueprintItem;
 import top.ribs.scguns.item.animated.AnimatedGunItem;
@@ -16,6 +17,8 @@ public class ModItems {
 
     public static final RegistryObject<Item> GRUB_FRAME = ITEMS.register("grub_frame",
             () -> new Item(new Item.Properties().food(ModFoods.GRUB_FRAME)));
+    public static final RegistryObject<Item> BODKIN = ITEMS.register("bodkin",
+            () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> NOTI = ITEMS.register("noti",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<AnimatedGunItem> GNASHER = ITEMS.register("gnasher",
@@ -122,6 +125,36 @@ public class ModItems {
             () -> new AnimatedGunItem(
                     new Item.Properties().stacksTo(1).durability(300),
                     "riven",
+                    ModSounds.MAG_OUT.get(),
+                    ModSounds.MAG_IN.get(),
+                    ModSounds.RELOAD_END.get(),
+                    ModSounds.COPPER_GUN_JAM.get(),
+                    ModSounds.COPPER_GUN_JAM.get()
+            ));
+    public static final RegistryObject<AnimatedGunItem> NICTIDE = ITEMS.register("nictide",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(300),
+                    "nictide",
+                    ModSounds.MAG_OUT.get(),
+                    ModSounds.MAG_IN.get(),
+                    ModSounds.RELOAD_END.get(),
+                    ModSounds.COPPER_GUN_JAM.get(),
+                    ModSounds.COPPER_GUN_JAM.get()
+            ));
+    public static final RegistryObject<PreloadedGunItem> ANISE = ITEMS.register("anise",
+            () -> new PreloadedGunItem(
+                    new Item.Properties().stacksTo(1).durability(1600).food(ModFoods.ANISE),
+                    "anise",
+                    ModSounds.MAG_OUT.get(),
+                    ModSounds.MAG_IN.get(),
+                    ModSounds.RELOAD_END.get(),
+                    ModSounds.COPPER_GUN_JAM.get(),
+                    ModSounds.COPPER_GUN_JAM.get()
+            ));
+    public static final RegistryObject<AnimatedGunItem> DACE_RAMAUAH = ITEMS.register("dace_ramauah",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(300),
+                    "dace_ramauah",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
                     ModSounds.RELOAD_END.get(),

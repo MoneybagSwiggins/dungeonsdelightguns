@@ -8,6 +8,7 @@
     }
   },
   "general": {
+    "weaponType": "special",
     "fireMode": "scguns:pulse",
     "fireTimer": 48,
     "gripType": "scguns:one_handed",

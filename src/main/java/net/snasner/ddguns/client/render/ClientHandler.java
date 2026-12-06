@@ -45,5 +45,6 @@ public class ClientHandler {
         ModelOverrides.register((Item)ModItems.RAYGUN_MK2.get(), new RaygunMk2Model());
         ModelOverrides.register((Item)ModItems.MILLEND_OVERDRIVE.get(), new MillendOverdriveModel());
         ModelOverrides.register((Item)ModItems.NEBILITSA.get(), new NebilitsaModel());
+        ModelOverrides.register((Item)ModItems.ANISE.get(), new AniseModel());
     }
 }

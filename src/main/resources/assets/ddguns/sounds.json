@@ -32,6 +32,14 @@
       }
     ]
   },
+  "item.anise.fire": {
+    "subtitle": "subtitle.scguns.fire",
+    "sounds": [
+      {
+        "name": "ddguns:item/anise/fire"
+      }
+    ]
+  },
   "item.wringman.enchant_fire": {
     "subtitle": "subtitle.scguns.fire",
     "sounds": [

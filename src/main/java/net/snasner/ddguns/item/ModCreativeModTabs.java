@@ -30,6 +30,8 @@ public class ModCreativeModTabs {
                             pOutput.accept(ModItems.RAYGUN_MK2.get());
                             pOutput.accept(ModItems.RIVEN.get());
                             pOutput.accept(ModItems.LUG.get());
+                            pOutput.accept(ModItems.ANISE.get());
+                            pOutput.accept(ModItems.DACE_RAMAUAH.get());
                             pOutput.accept(ModItems.WORMROOT_NEEDLE.get());
 
                         })

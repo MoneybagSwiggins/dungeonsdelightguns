@@ -4,7 +4,12 @@
       "size": 1.5,
       "yOffset": 3.3,
       "zOffset": -3,
-      "textureLocation": "muzzle_flash_8"
+      "textureLocation": "muzzle_flash_8",
+      "spawnParticles": true,
+      "particleType": "dungeonsdelight:dungeon_bubble",
+      "particleCount": 8,
+      "particleSpread": 0.7,
+      "particleRingRadius": 0.7
     }
   },
   "general": {
@@ -41,8 +46,8 @@
     "size": 2.0,
     "speed": 2.0,
     "trailLengthMultiplier": 2.0,
-    "impactEffect": "runiclib:venom",
-    "impactEffectDuration": 400,
+    "impactEffect": "runiclib:shatterspleen",
+    "impactEffectDuration": 300,
     "impactEffectChance": 1.0,
     "impactEffectAmplifier": 0
   },
