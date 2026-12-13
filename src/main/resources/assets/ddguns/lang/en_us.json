@@ -13,6 +13,14 @@
   "item.ddguns.ddguns_blueprint":"ROT Blueprint",
   "item.ddguns.flint_lockewood":"Flint Lockewood",
   "item.ddguns.noti":"Prepared in the Monster Pot",
+  "item.ddguns.anise":"Anise",
+  "item.ddguns.bodkin":"Bodkin",
+  "item.ddguns.dace_ramauah":"Dace Ramauah",
+  "item.ddguns.dace_vivartauah":"Dace Vivartauah",
+  "item.ddguns.tapeworm_shot":"Tapeworm Shot",
+  "item.ddguns.crabus_lunch":"Crabus Lunch",
+  "item.ddguns.deadnog":"Deadnog",
+  "item.ddguns.dreadnog":"Dreadnog",
   "item.ddguns.matter_baby":"Matter Baby",
 
   "scguns.desc.gnasher":"The First and most popular mass-produced weapon by the Rabble of Outcast Thralls. Its compact and modular nature was invaluable to those who search for resources in the tight underground structures.",
@@ -25,5 +33,8 @@
   "scguns.desc.raygun_mk2":"A weapon devised by a former eccentric COG scientist, the Grub concealed within unleashes rapid, if infrequent, bolts of deadly plasma.",
   "scguns.desc.lug":"The Grub within this weapon produces a pressurized gas, launching heavy shotballs at lethal speeds. Users without respirators frequently remark that this is not worth the attack on their nostrils.",
   "scguns.desc.wormroot_needle":"An innovation from a former Asgharian scientist Dr. Jag, a concoction has rendered a Grub docile enough to use as a potent venomous bio-weapon, but its invasive nature means it is seldom used by the masses of ROT.",
-  "scguns.desc.riven":"This volatile sidearm was built using principles from an old design of rifle, condensed down onto the robust frame of what was once a Choppa."
+  "scguns.desc.riven":"This volatile sidearm was built using principles from an old design of rifle, condensed down onto the robust frame of what was once a Choppa.",
+  "scguns.desc.anise":"With the right ingredients and components, a monster pot can meld together potent organic arms, in this case, an edible machine pistol with one magazine.",
+  "scguns.desc.dace_ramauah":"The first 'functional' firearm produced by ROT's Generalized Occult Division. This gun ignites buckshot in its chamber, causing an unstoppable chain reaction.",
+  "scguns.desc.dace_vivartauah":"A Conversion of the Dace Ramauah favored by Advanced ROT explorers, using an archaic mechanism to transform an uncontrollable shotgun into a controllable, high capacity pistol."
 }

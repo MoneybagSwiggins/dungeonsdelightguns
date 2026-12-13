@@ -1,0 +1,78 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "ddguns:item/dace_vivartauah",
+		"particle": "ddguns:item/dace_vivartauah"
+	},
+	"elements": [
+		{
+			"name": "extended_barrel",
+			"from": [7.35, 4.6, 4.2],
+			"to": [8.65, 5.9, 8.5],
+			"rotation": {"angle": -45, "axis": "z", "origin": [8, 5.25, 6.1]},
+			"faces": {
+				"north": {"uv": [4, 13, 4.75, 13.75], "texture": "#0"},
+				"east": {"uv": [6.5, 0, 8.75, 0.75], "texture": "#0"},
+				"south": {"uv": [13, 4.5, 13.75, 5.25], "texture": "#0"},
+				"west": {"uv": [6.5, 1, 8.75, 1.75], "texture": "#0"},
+				"up": {"uv": [2, 7, 2.75, 9.25], "texture": "#0"},
+				"down": {"uv": [3, 7, 3.75, 9.25], "texture": "#0"}
+			}
+		},
+		{
+			"name": "extended_barrel",
+			"from": [8.25, 5.75, 5.1],
+			"to": [8.25, 7.25, 9.1],
+			"rotation": {"angle": -45, "axis": "z", "origin": [8, 5.25, 6.1]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 0.75], "texture": "#0"},
+				"east": {"uv": [10, 5, 12, 5.75], "texture": "#0"},
+				"south": {"uv": [0, 0, 0, 0.75], "texture": "#0"},
+				"west": {"uv": [12.75, 5.25, 13, 5.5], "texture": "#0"},
+				"up": {"uv": [0, 0, 0, 2], "texture": "#0"},
+				"down": {"uv": [0, 0, 0, 2], "texture": "#0"}
+			}
+		},
+		{
+			"name": "extended_barrel",
+			"from": [8, 2.85, 5.1],
+			"to": [8, 4.35, 9.1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.75, 2.35, 6.1]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 0.75], "texture": "#0"},
+				"east": {"uv": [12.75, 5.25, 13, 5.5], "texture": "#0"},
+				"south": {"uv": [0, 0, 0, 0.75], "texture": "#0"},
+				"west": {"uv": [10, 6, 12, 6.75], "texture": "#0"},
+				"up": {"uv": [0, 0, 0, 2], "texture": "#0"},
+				"down": {"uv": [0, 0, 0, 2], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "gun_body",
+			"origin": [8, -6.5, 12.75],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "barrel",
+					"origin": [8, -4, 8.5],
+					"scope": 0,
+					"color": 1,
+					"children": [
+						{
+							"name": "extended_barrel",
+							"origin": [8, -3.5, 5.5],
+							"scope": 0,
+							"color": 5,
+							"children": [0, 1, 2]
+						}
+					]
+				}
+			]
+		}
+	]
+}

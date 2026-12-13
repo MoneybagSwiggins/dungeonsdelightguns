@@ -32,7 +32,12 @@ public class ModCreativeModTabs {
                             pOutput.accept(ModItems.LUG.get());
                             pOutput.accept(ModItems.ANISE.get());
                             pOutput.accept(ModItems.DACE_RAMAUAH.get());
+                            pOutput.accept(ModItems.DACE_VIVARTAUAH.get());
                             pOutput.accept(ModItems.WORMROOT_NEEDLE.get());
+                            pOutput.accept(ModItems.CRABUS_LUNCH.get());
+                            pOutput.accept(ModItems.TAPEWORM_SHOT.get());
+                            pOutput.accept(ModItems.DEADNOG.get());
+                            pOutput.accept(ModItems.DREADNOG.get());
 
                         })
                         .build());

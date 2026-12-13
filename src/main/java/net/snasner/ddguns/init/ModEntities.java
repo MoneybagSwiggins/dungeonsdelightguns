@@ -3,6 +3,7 @@ package net.snasner.ddguns.init;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
+import net.minecraft.world.level.Level;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -10,8 +11,8 @@ import net.minecraftforge.registries.RegistryObject;
 import net.snasner.ddguns.common.entity.projectile.BodkinProjectileEntity;
 
 import java.util.function.BiFunction;
-import java.util.logging.Level;
 
+import static net.minecraft.advancements.critereon.SlimePredicate.sized;
 import static net.snasner.ddguns.dungeonsdelightguns.MODID;
 
 public class ModEntities {

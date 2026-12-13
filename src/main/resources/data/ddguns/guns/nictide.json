@@ -39,7 +39,7 @@
     "damage": 7.5,
     "ejectsCasing": false,
     "gravity": false,
-    "item": "scguns:osborne_slug",
+    "item": "ddguns:bodkin",
     "life": 200,
     "size": 1.0,
     "speed": 0.2,

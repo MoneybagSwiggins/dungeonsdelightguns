@@ -17,6 +17,14 @@ public class ModItems {
 
     public static final RegistryObject<Item> GRUB_FRAME = ITEMS.register("grub_frame",
             () -> new Item(new Item.Properties().food(ModFoods.GRUB_FRAME)));
+    public static final RegistryObject<Item> CRABUS_LUNCH = ITEMS.register("crabus_lunch",
+            () -> new Item(new Item.Properties().food(ModFoods.CRABUS_LUNCH)));
+    public static final RegistryObject<Item> TAPEWORM_SHOT = ITEMS.register("tapeworm_shot",
+            () -> new Item(new Item.Properties().food(ModFoods.TAPEWORM_SHOT)));
+    public static final RegistryObject<Item> DEADNOG = ITEMS.register("deadnog",
+            () -> new Item(new Item.Properties().food(ModFoods.DEADNOG)));
+    public static final RegistryObject<Item> DREADNOG = ITEMS.register("dreadnog",
+            () -> new Item(new Item.Properties().food(ModFoods.DREADNOG)));
     public static final RegistryObject<Item> BODKIN = ITEMS.register("bodkin",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> NOTI = ITEMS.register("noti",
@@ -143,7 +151,7 @@ public class ModItems {
             ));
     public static final RegistryObject<PreloadedGunItem> ANISE = ITEMS.register("anise",
             () -> new PreloadedGunItem(
-                    new Item.Properties().stacksTo(1).durability(1600).food(ModFoods.ANISE),
+                    new Item.Properties().stacksTo(1).food(ModFoods.ANISE),
                     "anise",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
@@ -155,6 +163,16 @@ public class ModItems {
             () -> new AnimatedGunItem(
                     new Item.Properties().stacksTo(1).durability(300),
                     "dace_ramauah",
+                    ModSounds.MAG_OUT.get(),
+                    ModSounds.MAG_IN.get(),
+                    ModSounds.RELOAD_END.get(),
+                    ModSounds.COPPER_GUN_JAM.get(),
+                    ModSounds.COPPER_GUN_JAM.get()
+            ));
+    public static final RegistryObject<AnimatedGunItem> DACE_VIVARTAUAH = ITEMS.register("dace_vivartauah",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(300),
+                    "dace_vivartauah",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
                     ModSounds.RELOAD_END.get(),

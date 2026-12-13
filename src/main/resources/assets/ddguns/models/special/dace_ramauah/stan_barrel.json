@@ -1,0 +1,50 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "ddguns:item/dace_ramauah",
+		"particle": "ddguns:item/dace_ramauah"
+	},
+	"elements": [
+		{
+			"name": "standard_barrel",
+			"from": [7.35, 3.85, 6.1],
+			"to": [8.65, 5.15, 7.4],
+			"rotation": {"angle": -45, "axis": "z", "origin": [8, 4.5, 8]},
+			"faces": {
+				"north": {"uv": [6.5, 7.25, 6.875, 7.625], "texture": "#0"},
+				"east": {"uv": [0, 7.5, 0.375, 7.875], "texture": "#0"},
+				"south": {"uv": [0.5, 7.5, 0.875, 7.875], "texture": "#0"},
+				"west": {"uv": [1, 7.5, 1.375, 7.875], "texture": "#0"},
+				"up": {"uv": [1.5, 7.5, 1.875, 7.875], "texture": "#0"},
+				"down": {"uv": [2, 7.5, 2.375, 7.875], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "gun_body",
+			"origin": [8, -6.5, 12.75],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "barrel",
+					"origin": [8, -4, 8.5],
+					"scope": 0,
+					"color": 1,
+					"children": [
+						{
+							"name": "standard_barrel",
+							"origin": [8, -3.5, 3.5],
+							"scope": 0,
+							"color": 4,
+							"children": [0]
+						}
+					]
+				}
+			]
+		}
+	]
+}

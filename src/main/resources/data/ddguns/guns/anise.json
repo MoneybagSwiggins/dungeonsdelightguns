@@ -1,21 +1,21 @@
 {
   "display": {
     "flash": {
-      "size": 0.8,
-      "yOffset": 5.3,
-      "zOffset": -3,
-      "xOffset": -1.5,
-      "textureLocation": "muzzle_flash_1"
+      "size": 1.5,
+      "yOffset": 5.6,
+      "zOffset": -5.5,
+      "xOffset": -0.5,
+      "textureLocation": "muzzle_flash_bodkin"
     }
   },
   "general": {
     "fireMode": "scguns:automatic",
     "gripType": "scguns:one_handed",
-    "rate": 2,
+    "rate": 1,
     "meleeDamage": 2.5,
     "meleeReach": 2.5,
     "meleeCooldownTicks": 10,
-    "hotBarrelRate": 4,
+    "hotBarrelRate": 1,
     "criticalChance": 0.08
   },
   "modules": {
@@ -30,24 +30,24 @@
     "recoilAngle": 2.5,
     "recoilKick": 1.5,
     "alwaysSpread": true,
-    "spread": 3.0,
-    "damageFalloffStart": 12.0,
-    "damageFalloffEnd": 25.0,
+    "spread": 2.0,
+    "damageFalloffStart": 15.0,
+    "damageFalloffEnd": 28.0,
     "damageFalloffMinMultiplier": 0.65,
-    "damage": 6.5,
+    "damage": 2.5,
     "criticalChance": 0.05,
-    "gravity": false,
+    "gravity": true,
     "ejectsCasing": false,
     "item": "ddguns:bodkin",
     "life": 45,
     "size": 0.05,
-    "speed": 7.0,
+    "speed": 4.0,
     "trailLengthMultiplier": 2.0
   },
   "reloads": {
     "emptyMagTimer": 10,
-    "maxAmmo": 30,
-    "reloadItem": "scguns:compact_advanced_round",
+    "maxAmmo": 50,
+    "reloadItem": "ddguns:bodkin",
     "reloadTimer": 50,
     "reloadType": "scguns:mag_fed"
   },

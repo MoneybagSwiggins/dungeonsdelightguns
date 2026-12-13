@@ -32,14 +32,11 @@
       },
       "stock": {
         "scale": 0.0
-      },
-      "magazine": {
-        "scale": 0.0
       }
     },
     "zoom": {
       "fovModifier": 0.6,
-      "yOffset": 5.9,
+      "yOffset": 7.6,
       "zOffset": 1.25
     }
   },
@@ -60,7 +57,11 @@
     "life": 55,
     "size": 0.05,
     "speed": 4.5,
-    "trailLengthMultiplier": 2.0
+    "trailLengthMultiplier": 2.0,
+    "impactEffect": "runiclib:venom",
+    "impactEffectDuration": 300,
+    "impactEffectChance": 1.0,
+    "impactEffectAmplifier": 1
   },
   "reloads": {
     "emptyMagTimer": 10,

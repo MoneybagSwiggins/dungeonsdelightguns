@@ -1,0 +1,64 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "ddguns:item/dace_vivartauah",
+		"particle": "ddguns:item/dace_vivartauah"
+	},
+	"elements": [
+		{
+			"name": "muzzle_brake",
+			"from": [7.35, 4.6, 4.725],
+			"to": [8.65, 5.9, 5.025],
+			"rotation": {"angle": -45, "axis": "z", "origin": [8, 5.25, 9.875]},
+			"faces": {
+				"north": {"uv": [5, 13, 5.75, 13.75], "texture": "#0"},
+				"east": {"uv": [1.5, 14, 1.75, 14.75], "texture": "#0"},
+				"south": {"uv": [13, 5.5, 13.75, 6.25], "texture": "#0"},
+				"west": {"uv": [2, 14, 2.25, 14.75], "texture": "#0"},
+				"up": {"uv": [14, 0.5, 14.75, 0.75], "texture": "#0"},
+				"down": {"uv": [2.5, 14, 3.25, 14.25], "texture": "#0"}
+			}
+		},
+		{
+			"name": "muzzle_brake",
+			"from": [6.5, 4.25, 4.9725],
+			"to": [9.5, 6.25, 7.9725],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 9, 14.375]},
+			"faces": {
+				"north": {"uv": [6.5, 2, 8, 3], "texture": "#0"},
+				"east": {"uv": [10, 7, 11.5, 8], "texture": "#0"},
+				"south": {"uv": [10, 8, 11.5, 9], "texture": "#0"},
+				"west": {"uv": [10, 9, 11.5, 10], "texture": "#0"},
+				"up": {"uv": [3, 0, 4.5, 1.5], "texture": "#0"},
+				"down": {"uv": [3, 1.5, 4.5, 3], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "gun_body",
+			"origin": [8, -6.5, 12.75],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "barrel",
+					"origin": [8, -4, 8.5],
+					"scope": 0,
+					"color": 1,
+					"children": [
+						{
+							"name": "muzzle_brake",
+							"origin": [8, -3.25, -0.3775],
+							"scope": 0,
+							"color": 6,
+							"children": [0, 1]
+						}
+					]
+				}
+			]
+		}
+	]
+}

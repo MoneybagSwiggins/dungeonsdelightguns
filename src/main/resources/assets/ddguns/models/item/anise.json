@@ -1,8 +1,8 @@
 {
   "parent": "builtin/entity",
   "textures": {
-    "1": "scguns:item/anthralite_ingot",
-    "particle": "scguns:item/anthralite_ingot"
+    "1": "ddguns:item/bodkin",
+    "particle": "ddguns:item/bodkin"
   },
   "display": {
     "thirdperson_righthand": {
