@@ -19,11 +19,6 @@
     "criticalChance": 0.08
   },
   "modules": {
-    "attachments": {
-      "magazine": {
-        "scale": 0.0
-      }
-    }
   },
   "projectile": {
     "advantage": "scguns:none",

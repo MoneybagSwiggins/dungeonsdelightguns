@@ -1,6 +1,34 @@
 {
-  "parent": "item/generated",
+  "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "ddguns:item/bodkin"
+    "0": "ddguns:items/bodkin",
+    "particle": "ddguns:item/bodkin"
+  },
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "ddguns:item/bodkin_3d"
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "parent": "ddguns:item/bodkin_2d"
+    },
+    "firstperson_lefthand": {
+      "parent": "ddguns:item/bodkin_2d"
+    },
+    "thirdperson_righthand": {
+      "parent": "ddguns:item/bodkin_2d"
+    },
+    "thirdperson_lefthand": {
+      "parent": "ddguns:item/bodkin_2d"
+    },
+    "fixed": {
+      "parent": "ddguns:item/bodkin_2d"
+    },
+    "gui": {
+      "parent": "ddguns:item/bodkin_2d"
+    },
+    "ground": {
+      "parent": "ddguns:item/bodkin_2d"
+    }
   }
 }

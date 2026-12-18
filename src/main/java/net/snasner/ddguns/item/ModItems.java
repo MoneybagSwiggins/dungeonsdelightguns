@@ -1,6 +1,7 @@
 package net.snasner.ddguns.item;
 
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Rarity;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -25,6 +26,8 @@ public class ModItems {
             () -> new Item(new Item.Properties().food(ModFoods.DEADNOG)));
     public static final RegistryObject<Item> DREADNOG = ITEMS.register("dreadnog",
             () -> new Item(new Item.Properties().food(ModFoods.DREADNOG)));
+    public static final RegistryObject<Item> FRUITIGER_AERO_YAMS = ITEMS.register("fruitiger_aero_yams",
+            () -> new Item(new Item.Properties().food(ModFoods.FRUITIGER_AERO_YAMS).rarity(Rarity.UNCOMMON)));
     public static final RegistryObject<Item> BODKIN = ITEMS.register("bodkin",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> NOTI = ITEMS.register("noti",

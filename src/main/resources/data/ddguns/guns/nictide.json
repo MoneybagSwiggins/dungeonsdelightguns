@@ -1,13 +1,14 @@
 {
   "display": {
     "flash": {
-      "size": 1.0,
+      "size": 1.8,
       "yOffset": 3.9,
       "zOffset": -5.0,
-      "textureLocation": "muzzle_flash_11"
+      "textureLocation": "muzzle_flash_nitro_keg"
     }
   },
   "general": {
+    "weaponType": "special",
     "alwaysSpread": false,
     "fireMode": "scguns:semi_automatic",
     "gripType": "scguns:two_handed",
