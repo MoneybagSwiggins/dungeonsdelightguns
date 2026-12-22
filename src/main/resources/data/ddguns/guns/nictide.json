@@ -41,9 +41,9 @@
     "ejectsCasing": false,
     "gravity": false,
     "item": "ddguns:bodkin",
-    "life": 200,
-    "size": 1.0,
-    "speed": 0.2,
+    "life": 2,
+    "size": 5.0,
+    "speed": 2.0,
     "trailLengthMultiplier": 2.0
   },
   "reloads": {

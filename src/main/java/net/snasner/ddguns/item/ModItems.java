@@ -54,7 +54,7 @@ public class ModItems {
             ));
     public static final RegistryObject<AnimatedGunItem> CHOPPA_CONVERSION = ITEMS.register("choppa_conversion",
             () -> new AnimatedGunItem(
-                    new Item.Properties().stacksTo(1).durability(300),
+                    new Item.Properties().stacksTo(1).durability(600),
                     "choppa_conversion",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
@@ -84,7 +84,7 @@ public class ModItems {
             ));
     public static final RegistryObject<AnimatedGunItem> WORMROOT_NEEDLE = ITEMS.register("wormroot_needle",
             () -> new AnimatedGunItem(
-                    new Item.Properties().stacksTo(1).durability(300),
+                    new Item.Properties().stacksTo(1).durability(800),
                     "wormroot_needle",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
@@ -114,7 +114,7 @@ public class ModItems {
             ));
     public static final RegistryObject<AnimatedGunItem> RAYGUN_MK2 = ITEMS.register("raygun_mk2",
             () -> new AnimatedGunItem(
-                    new Item.Properties().stacksTo(1).durability(300),
+                    new Item.Properties().stacksTo(1).durability(450),
                     "raygun_mk2",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
@@ -124,7 +124,7 @@ public class ModItems {
             ));
     public static final RegistryObject<AnimatedGunItem> WRINGMAN = ITEMS.register("wringman",
             () -> new AnimatedGunItem(
-                    new Item.Properties().stacksTo(1).durability(300),
+                    new Item.Properties().stacksTo(1).durability(750),
                     "wringman",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
@@ -164,7 +164,7 @@ public class ModItems {
             ));
     public static final RegistryObject<AnimatedGunItem> DACE_RAMAUAH = ITEMS.register("dace_ramauah",
             () -> new AnimatedGunItem(
-                    new Item.Properties().stacksTo(1).durability(300),
+                    new Item.Properties().stacksTo(1).durability(400),
                     "dace_ramauah",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
@@ -174,7 +174,7 @@ public class ModItems {
             ));
     public static final RegistryObject<AnimatedGunItem> DACE_VIVARTAUAH = ITEMS.register("dace_vivartauah",
             () -> new AnimatedGunItem(
-                    new Item.Properties().stacksTo(1).durability(300),
+                    new Item.Properties().stacksTo(1).durability(480),
                     "dace_vivartauah",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),

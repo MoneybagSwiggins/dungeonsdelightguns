@@ -16,6 +16,7 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.snasner.ddguns.client.render.ClientHandler;
 import net.snasner.ddguns.common.entity.projectile.BodkinProjectileEntity;
 import net.snasner.ddguns.init.ModEntities;
+import net.snasner.ddguns.init.ModSounds;
 import net.snasner.ddguns.item.ModCreativeModTabs;
 import net.snasner.ddguns.item.ModItems;
 import org.slf4j.Logger;
@@ -39,6 +40,7 @@ public class dungeonsdelightguns
 
         ModCreativeModTabs.register(modEventBus);
         ModEntities.register(modEventBus);
+        ModSounds.register(modEventBus);
         ModItems.register(modEventBus);
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
