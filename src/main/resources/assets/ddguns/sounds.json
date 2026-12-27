@@ -40,6 +40,30 @@
       }
     ]
   },
+  "item.crux.fire": {
+    "subtitle": "subtitle.scguns.fire",
+    "sounds": [
+      {
+        "name": "ddguns:item/crux/fire"
+      }
+    ]
+  },
+  "item.frustum.fire": {
+    "subtitle": "subtitle.scguns.fire",
+    "sounds": [
+      {
+        "name": "ddguns:item/frustum/fire"
+      }
+    ]
+  },
+  "item.angstrom.fire": {
+    "subtitle": "subtitle.scguns.fire",
+    "sounds": [
+      {
+        "name": "ddguns:item/angstrom/fire"
+      }
+    ]
+  },
   "item.wringman.enchant_fire": {
     "subtitle": "subtitle.scguns.fire",
     "sounds": [

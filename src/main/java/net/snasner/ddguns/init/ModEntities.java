@@ -9,6 +9,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.snasner.ddguns.common.entity.projectile.BodkinProjectileEntity;
+import net.snasner.ddguns.common.entity.projectile.ChargedShardProjectileEntity;
 
 import java.util.function.BiFunction;
 
@@ -19,6 +20,7 @@ public class ModEntities {
     public static final DeferredRegister<EntityType<?>> REGISTER = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, MODID);
 
     public static final RegistryObject<EntityType<BodkinProjectileEntity>> BODKIN_PROJECTILE = registerBasic("bodkin_projectile",BodkinProjectileEntity::new);
+    public static final RegistryObject<EntityType<ChargedShardProjectileEntity>> CHARGED_SHARD_PROJECTILE = registerBasic("charged_shard_projectile",ChargedShardProjectileEntity::new);
 
     private static <T extends Entity> RegistryObject<EntityType<T>> registerBasic(String id, BiFunction<EntityType<T>, Level, T> function)
     {

@@ -1,0 +1,71 @@
+{
+  "display": {
+    "flash": {
+      "size": 1.0,
+      "yOffset": 4.2,
+      "zOffset": -11,
+      "textureLocation": "muzzle_flash_9"
+    }
+  },
+  "general": {
+    "weaponType": "pistol",
+    "hasCameraShake": false,
+    "fireMode": "scguns:semi_automatic",
+    "gripType": "scguns:one_handed",
+    "baseGripType": "scguns:one_handed",
+    "rate": 11,
+    "speedModifier": 1.0,
+    "meleeDamage": 2.5,
+    "meleeCooldownTicks": 10,
+    "hotBarrelRate": 15
+  },
+  "modules": {
+    "attachments": {
+      "scope": {
+        "size": 0.8,
+        "yOffset": 5.2,
+        "zOffset": 4.5
+      }
+    },
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 6.7,
+      "zOffset": -1.5
+    }
+  },
+  "projectile": {
+    "recoilAngle": 3.0,
+    "recoilKick": 1.0,
+    "spread": 0.0,
+    "criticalChance": 0.2,
+    "advantage": "scguns:none",
+    "damage": 20.0,
+    "armorPen": 7.0,
+    "ejectsCasing": true,
+    "casingType": "ddguns:depleted_shard",
+    "casingParticle": "ddguns:depleted_shard_casing",
+    "gravity": false,
+    "item": "scguns:charged_amethyst_shard",
+    "life": 40,
+    "size": 1.0,
+    "speed": 2.0,
+    "trailLengthMultiplier": 2.0
+  },
+  "reloads": {
+    "emptyMagTimer": 50,
+    "maxAmmo": 9,
+    "reloadItem": "scguns:charged_amethyst_shard",
+    "reloadByproduct": "scguns:depleted_energy_core",
+    "byproductChance": 0.65,
+    "reloadTimer": 20,
+    "reloadType": "scguns:mag_fed"
+  },
+  "sounds": {
+    "cock": "scguns:item.pistol.cock",
+    "enchantedFire": "ddguns:item.crux.fire",
+    "preFire": "scguns:item.gauss.pre_fire",
+    "fire": "ddguns:item.crux.fire",
+    "reload": "scguns:item.pistol.reload",
+    "flyby": "scguns:bullet.flyby1"
+  }
+}

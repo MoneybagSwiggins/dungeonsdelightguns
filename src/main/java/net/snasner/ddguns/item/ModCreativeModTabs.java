@@ -29,6 +29,7 @@ public class ModCreativeModTabs {
                             pOutput.accept(ModItems.MILLEND_OVERDRIVE.get());
                             pOutput.accept(ModItems.RAYGUN_MK2.get());
                             pOutput.accept(ModItems.RIVEN.get());
+                            pOutput.accept(ModItems.CRUX.get());
                             pOutput.accept(ModItems.LUG.get());
                             pOutput.accept(ModItems.ANISE.get());
                             pOutput.accept(ModItems.DACE_RAMAUAH.get());

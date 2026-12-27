@@ -32,6 +32,8 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> NOTI = ITEMS.register("noti",
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> DEPLETED_SHARD = ITEMS.register("depleted_shard",
+            () -> new Item(new Item.Properties()));
     public static final RegistryObject<AnimatedGunItem> GNASHER = ITEMS.register("gnasher",
             () -> new AnimatedGunItem(
                     new Item.Properties().stacksTo(1).durability(300),
@@ -136,6 +138,16 @@ public class ModItems {
             () -> new AnimatedGunItem(
                     new Item.Properties().stacksTo(1).durability(300),
                     "riven",
+                    ModSounds.MAG_OUT.get(),
+                    ModSounds.MAG_IN.get(),
+                    ModSounds.RELOAD_END.get(),
+                    ModSounds.COPPER_GUN_JAM.get(),
+                    ModSounds.COPPER_GUN_JAM.get()
+            ));
+    public static final RegistryObject<AnimatedGunItem> CRUX = ITEMS.register("crux",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(300),
+                    "crux",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
                     ModSounds.RELOAD_END.get(),
