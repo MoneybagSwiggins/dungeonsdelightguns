@@ -37,6 +37,8 @@
   },
   "projectile": {
     "advantage": "scguns:none",
+    "playerKnockBack": true,
+    "playerKnockBackStrength": 0.1,
     "damageFalloffStart": 15.0,
     "damageFalloffEnd": 40.0,
     "damageFalloffMinMultiplier": 0.65,

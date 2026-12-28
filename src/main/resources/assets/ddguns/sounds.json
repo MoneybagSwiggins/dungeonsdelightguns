@@ -40,6 +40,14 @@
       }
     ]
   },
+  "item.ellipsis.fire": {
+    "subtitle": "subtitle.scguns.fire",
+    "sounds": [
+      {
+        "name": "ddguns:item/ellipsis/fire"
+      }
+    ]
+  },
   "item.crux.fire": {
     "subtitle": "subtitle.scguns.fire",
     "sounds": [

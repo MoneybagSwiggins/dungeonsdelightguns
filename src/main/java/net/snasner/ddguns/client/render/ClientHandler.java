@@ -46,6 +46,8 @@ public class ClientHandler {
         ModelOverrides.register((Item)ModItems.MILLEND_OVERDRIVE.get(), new MillendOverdriveModel());
         ModelOverrides.register((Item)ModItems.NEBILITSA.get(), new NebilitsaModel());
         ModelOverrides.register((Item)ModItems.ANISE.get(), new AniseModel());
+        ModelOverrides.register((Item)ModItems.CRUX.get(), new CruxModel());
+        ModelOverrides.register((Item)ModItems.ELLIPSIS.get(), new EllipsisModel());
         ModelOverrides.register((Item)ModItems.DACE_RAMAUAH.get(), new DaceRamauahModel());
         ModelOverrides.register((Item)ModItems.DACE_VIVARTAUAH.get(), new DaceVivartauahModel());
     }

@@ -14,6 +14,9 @@
   "item.ddguns.flint_lockewood":"Flint Lockewood",
   "item.ddguns.noti":"Prepared in the Monster Pot",
   "item.ddguns.anise":"Anise",
+  "item.ddguns.crux":"Crux",
+  "item.ddguns.ellipsis":"Ellipsis",
+  "item.ddguns.depleted_shard":"Depleted Shard",
   "item.ddguns.bodkin":"Bodkin",
   "item.ddguns.dace_ramauah":"Dace Ramauah",
   "item.ddguns.dace_vivartauah":"Dace Vivartauah",
@@ -36,6 +39,8 @@
   "scguns.desc.wormroot_needle":"An innovation from a former Asgharian scientist Dr. Jag, a concoction has rendered a Grub docile enough to use as a potent venomous bio-weapon, but its invasive nature means it is seldom used by the masses of ROT.",
   "scguns.desc.riven":"This volatile sidearm was built using principles from an old design of rifle, condensed down onto the robust frame of what was once a Choppa.",
   "scguns.desc.anise":"With the right ingredients and components, a monster pot can meld together potent organic arms, in this case, an edible machine pistol with one magazine.",
+  "scguns.desc.crux":"A small, compact pistol made to use the abundance of amethyst shards near certain ROT settlements with reckless abandon as fuel for its energy projectiles.",
+  "scguns.desc.ellipsis":"Triple reciprocating laser barrels allow this experimental weapon to function as something akin to a laser shotgun, firing incredibly powerful energy blasts.",
   "scguns.desc.dace_ramauah":"The first 'functional' firearm produced by ROT's Generalized Occult Division. This gun ignites buckshot in its chamber, causing an unstoppable chain reaction.",
   "scguns.desc.dace_vivartauah":"A Conversion of the Dace Ramauah favored by Advanced ROT explorers, using an archaic mechanism to transform an uncontrollable shotgun into a controllable, high capacity pistol."
 }

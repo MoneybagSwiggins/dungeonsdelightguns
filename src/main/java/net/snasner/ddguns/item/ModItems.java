@@ -36,7 +36,7 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<AnimatedGunItem> GNASHER = ITEMS.register("gnasher",
             () -> new AnimatedGunItem(
-                    new Item.Properties().stacksTo(1).durability(300),
+                    new Item.Properties().stacksTo(1).durability(400),
                     "gnasher",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
@@ -58,6 +58,16 @@ public class ModItems {
             () -> new AnimatedGunItem(
                     new Item.Properties().stacksTo(1).durability(600),
                     "choppa_conversion",
+                    ModSounds.MAG_OUT.get(),
+                    ModSounds.MAG_IN.get(),
+                    ModSounds.RELOAD_END.get(),
+                    ModSounds.COPPER_GUN_JAM.get(),
+                    ModSounds.COPPER_GUN_JAM.get()
+            ));
+    public static final RegistryObject<AnimatedGunItem> ELLIPSIS = ITEMS.register("ellipsis",
+            () -> new AnimatedGunItem(
+                    new Item.Properties().stacksTo(1).durability(400),
+                    "ellipsis",
                     ModSounds.MAG_OUT.get(),
                     ModSounds.MAG_IN.get(),
                     ModSounds.RELOAD_END.get(),
